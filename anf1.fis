@@ -1,0 +1,33 @@
+[System]
+Name='anf1'
+Type='sugeno'
+Version=2.0
+NumInputs=1
+NumOutputs=1
+NumRules=3
+AndMethod='prod'
+OrMethod='probor'
+ImpMethod='prod'
+AggMethod='sum'
+DefuzzMethod='wtaver'
+
+[Input1]
+Name='input1'
+Range=[-111.675616698592 399.999990162858]
+NumMFs=3
+MF1='in1mf1':'trimf',[-367.513420129317 -111.67068893241 144.163056989038]
+MF2='in1mf2':'trimf',[-111.680544454079 144.15403539802 400.013069061808]
+MF3='in1mf3':'trimf',[144.141160449452 399.986910767234 655.837793593582]
+
+[Output1]
+Name='output'
+Range=[14.8443262515757 442.57536155077]
+NumMFs=3
+MF1='out1mf1':'constant',[35.435783235943]
+MF2='out1mf2':'constant',[95.8994467897551]
+MF3='out1mf3':'constant',[451.60547634597]
+
+[Rules]
+1, 1 (1) : 1
+2, 2 (1) : 1
+3, 3 (1) : 1
